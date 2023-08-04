@@ -18,6 +18,3 @@ Welcome to the golang-learning-docs wiki!
 8. learning8.md 依赖管理
 9. learning9.md 泛型
 10. learning10.md 文件读写 
-11. learning11.md 
-12. learning12.md 
-13. learning13.md
